@@ -27,26 +27,27 @@ plain `git` mirrors, search, and run-over-run diffing. **If the two ever
 disagree, the live page is current.**
 
 <details>
-<summary><strong>83 checked</strong> · ✅ 29 passing · ❌ 9 failing · ❔ 45 undetermined — expand for the snapshot</summary>
+<summary><strong>83 checked</strong> · ✅ 30 passing · ❌ 8 failing · ❔ 45 undetermined — expand for the snapshot</summary>
 
 | Source | Site | Health | Detail |
 | --- | --- | :---: | --- |
 | **Anime Anyway** | https://animeanyway.com/ | ✅ PASS | 2 chapters, 20815 chars |
 | **Asura Scans** | https://asurascans.com | ✅ PASS | 3241 chapters, 11143 chars |
 | **Baka-Tsuki** | https://www.baka-tsuki.org/project/ | ✅ PASS | 2 chapters, 254198 chars |
-| **Beast Novels** | https://beastnovels.com/ | ✅ PASS | 932 chapters, 17700 chars |
+| **Beast Novels** | https://beastnovels.com/ | ✅ PASS | 943 chapters, 17700 chars |
 | **BoonNovel** | https://reader.boondollars.com | ✅ PASS | 819 chapters, 10474 chars |
 | **BronsTL** | https://bronstl.com | ✅ PASS | 10 chapters, 748 chars |
 | **Dreamy Translations** | https://dreamy-translations.com | ✅ PASS | 241 chapters, 10223 chars |
 | **Faq Wiki** | https://faqwiki.xyz | ✅ PASS | 402 chapters, 14317 chars |
-| **Firebird's Nest** | https://firebirdsnest.org | ✅ PASS | 133 chapters, 18894 chars |
-| **Genesis** | https://genesistudio.com | ✅ PASS | 5 chapters, 17829 chars |
+| **Firebird's Nest** | https://firebirdsnest.org | ✅ PASS | 3 chapters, 9181 chars |
+| **Genesis** | https://genesistudio.com | ✅ PASS | 4 chapters, 7842 chars |
 | **Hen Novel Translations** | https://hennoveltranslations.org | ✅ PASS | 411 chapters, 1938 chars |
-| **iNovelTranslation** | https://inoveltranslation.com | ✅ PASS | 85 chapters, 9119 chars |
-| **Konkon** | https://konkon.ink | ✅ PASS | 95 chapters, 7613 chars |
+| **iNovelTranslation** | https://inoveltranslation.com | ✅ PASS | 86 chapters, 9119 chars |
+| **Konkon** | https://konkon.ink | ✅ PASS | 407 chapters, 8011 chars |
 | **Light Novel Translations** | https://lightnovelstranslations.com/ | ✅ PASS | 32 chapters, 8119 chars |
 | **LnMTL** | https://lnmtl.com/ | ✅ PASS | 100 chapters, 14323 chars |
 | **LNORI** | https://lnori.com/ | ✅ PASS | 305 chapters, 336 chars |
+| **Machine Editing (MyLasted)** | https://mylasted.blogspot.com | ✅ PASS | 101 chapters, 26199 chars |
 | **Maehwasup** | https://maehwasup.com | ✅ PASS | 1240 chapters, 17625 chars |
 | **Mizupan's Archives** | https://mizupanshoko.wordpress.com | ✅ PASS | 39 chapters, 4023 chars |
 | **MVLEMPYR** | https://www.mvlempyr.io/ | ✅ PASS | 839 chapters, 6979 chars |
@@ -58,12 +59,11 @@ disagree, the live page is current.**
 | **The Sylthorian** | https://thesylthorian.com | ✅ PASS | 169 chapters, 18011 chars |
 | **We Tried TLS** | https://wetriedtls.com | ✅ PASS | 893 chapters, 10750 chars |
 | **Web Novel Translation** | https://wntl.net/ | ✅ PASS | 626 chapters, 3690 chars |
-| **WTR-LAB** | https://wtr-lab.com/ | ✅ PASS | 503 chapters, 11880 chars |
+| **WTR-LAB** | https://wtr-lab.com/ | ✅ PASS | 114 chapters, 9291 chars |
 | **Wuxia World** | https://www.wuxiaworld.com/ | ✅ PASS | 357 chapters, 8351 chars |
 | **Divine Dao Library** | https://www.divinedaolibrary.com/ | ❌ FAIL | Returned no novels |
-| **LNCrawler** | https://lncrawler.monster | ❌ FAIL | Could not load the novel this-game-is-too-realistic?lang=en |
-| **Machine Editing (MyLasted)** | https://mylasted.blogspot.com | ❌ FAIL | Machine Editing: HTTP 429. |
 | **Nightjar Reads** | https://nightjarreads.com | ❌ FAIL | Content too short (121 chars, expected >= 200) |
+| **NovelDex** | https://noveldex.io | ❌ FAIL | Returned no novels |
 | **Peach Puff Translations** | https://peachpuff.in/ | ❌ FAIL | Returned no novels |
 | **Read From Net** | https://readfrom.net/ | ❌ FAIL | Returned no novels |
 | **Seirei Translations** | https://seireitranslations.blogspot.com | ❌ FAIL | Seirei Translations: HTTP 429. |
@@ -91,6 +91,7 @@ disagree, the live page is current.**
 | **LeafStudio** | https://leafstudio.site/ | ❔ UNKNOWN | fetch failed |
 | **LightNovel.to** | https://lightnovel.to | ❔ UNKNOWN | DNS lookup failed (ENOTFOUND) |
 | **LightNovelWorld** | https://lightnovelworld.org/ | ❔ UNKNOWN | DNS lookup failed (ENOTFOUND) |
+| **LNCrawler** | https://lncrawler.monster | ❔ UNKNOWN | fetch failed |
 | **Luminare Translations** | https://luminaretranslations.com | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
 | **Mynovels** | https://mynovels.su/ | ❔ UNKNOWN | 403 Cloudflare edge challenge (bot rule) |
 | **Novel Archive** | https://novelarchive.cc | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
@@ -98,7 +99,6 @@ disagree, the live page is current.**
 | **Novel Bin** | https://novelbin.xyz/ | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
 | **Novel Hall** | https://novelhall.com/ | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
 | **Novel Updates** | https://www.novelupdates.com/ | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
-| **NovelDex** | https://noveldex.io | ❔ UNKNOWN | 503 Cloudflare edge challenge (bot rule) |
 | **Novelight** | https://novelight.net/ | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
 | **Novelito** | https://noveli.to | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
 | **NovelPing** | https://novelping.com | ❔ UNKNOWN | 403 blocked by Cloudflare (cf-mitigated: challenge) |
