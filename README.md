@@ -42,31 +42,31 @@ disagree, the live page is current.**
 | **Firebird's Nest** | https://firebirdsnest.org | ✅ PASS | 3 chapters, 9181 chars |
 | **Genesis** | https://genesistudio.com | ✅ PASS | 4 chapters, 7842 chars |
 | **Hen Novel Translations** | https://hennoveltranslations.org | ✅ PASS | 411 chapters, 1938 chars |
-| **iNovelTranslation** | https://inoveltranslation.com | ✅ PASS | 86 chapters, 9119 chars |
-| **Konkon** | https://konkon.ink | ✅ PASS | 407 chapters, 8011 chars |
+| **iNovelTranslation** | https://inoveltranslation.com | ✅ PASS | 87 chapters, 9119 chars |
+| **Konkon** | https://konkon.ink | ✅ PASS | 95 chapters, 7613 chars |
 | **Light Novel Translations** | https://lightnovelstranslations.com/ | ✅ PASS | 32 chapters, 8119 chars |
 | **LnMTL** | https://lnmtl.com/ | ✅ PASS | 100 chapters, 14323 chars |
 | **LNORI** | https://lnori.com/ | ✅ PASS | 305 chapters, 336 chars |
-| **Machine Editing (MyLasted)** | https://mylasted.blogspot.com | ✅ PASS | 101 chapters, 26199 chars |
-| **Maehwasup** | https://maehwasup.com | ✅ PASS | 1240 chapters, 17625 chars |
+| **Maehwasup** | https://maehwasup.com | ✅ PASS | 1241 chapters, 17625 chars |
 | **Mizupan's Archives** | https://mizupanshoko.wordpress.com | ✅ PASS | 39 chapters, 4023 chars |
 | **MVLEMPYR** | https://www.mvlempyr.io/ | ✅ PASS | 839 chapters, 6979 chars |
 | **Novel7s** | https://novel7s.com | ✅ PASS | 70 chapters, 12123 chars |
 | **NovelBuddy** | https://novelbuddy.me/ | ✅ PASS | 3956 chapters, 17954 chars |
 | **NovelHi** | https://novelhi.com/ | ✅ PASS | 7464 chapters, 4405 chars |
 | **NovelRest** | https://novelrest.vercel.app | ✅ PASS | 12 chapters, 563 chars |
+| **Seirei Translations** | https://seireitranslations.blogspot.com | ✅ PASS | 181 chapters, 18101 chars |
 | **Tensurafan** | https://tensurafan.github.io | ✅ PASS | 157 chapters, 46819 chars |
 | **The Sylthorian** | https://thesylthorian.com | ✅ PASS | 169 chapters, 18011 chars |
 | **We Tried TLS** | https://wetriedtls.com | ✅ PASS | 893 chapters, 10750 chars |
 | **Web Novel Translation** | https://wntl.net/ | ✅ PASS | 626 chapters, 3690 chars |
-| **WTR-LAB** | https://wtr-lab.com/ | ✅ PASS | 114 chapters, 9291 chars |
+| **WTR-LAB** | https://wtr-lab.com/ | ✅ PASS | 130 chapters, 9626 chars |
 | **Wuxia World** | https://www.wuxiaworld.com/ | ✅ PASS | 357 chapters, 8351 chars |
 | **Divine Dao Library** | https://www.divinedaolibrary.com/ | ❌ FAIL | Returned no novels |
+| **Machine Editing (MyLasted)** | https://mylasted.blogspot.com | ❌ FAIL | Machine Editing: HTTP 429. |
 | **Nightjar Reads** | https://nightjarreads.com | ❌ FAIL | Content too short (121 chars, expected >= 200) |
 | **NovelDex** | https://noveldex.io | ❌ FAIL | Returned no novels |
 | **Peach Puff Translations** | https://peachpuff.in/ | ❌ FAIL | Returned no novels |
 | **Read From Net** | https://readfrom.net/ | ❌ FAIL | Returned no novels |
-| **Seirei Translations** | https://seireitranslations.blogspot.com | ❌ FAIL | Seirei Translations: HTTP 429. |
 | **Skythewood Translations** | https://skythewood.blogspot.com | ❌ FAIL | Returned no novels |
 | **Witch Cult Translations** | https://witchculttranslation.com | ❌ FAIL | No chapters returned |
 | **Archive Of Our Own** | https://archiveofourown.org/ | ❔ UNKNOWN | Network error (ETIMEDOUT) |
